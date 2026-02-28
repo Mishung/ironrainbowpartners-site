@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Market Position Report | Iron Rainbow Partner Network</title>
+  <meta name="description" content="Get a free Market Position Report for your powder coating shop. See your digital presence score, growth opportunities, and revenue potential.">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon/32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon/16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon/180x180.png">
+
+  <style>
+    /* === IRON RAINBOW DESIGN SYSTEM === */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --color-primary: #ffd60a;
+      --color-primary-hover: #e6c109;
+      --bg-color-1: #1a1a1a;
+      --bg-color-2: #2a2a2a;
+      --bg-color-3: #3a3a3a;
+      --text-color-primary: hsla(0, 0%, 100%, 1);
+      --text-color-secondary: hsla(0, 0%, 80%, 1);
+      --text-color-tertiary: hsla(0, 0%, 60%, 1);
+      --font-size-s: 1rem;
+      --font-size-m: 1.125rem;
+      --font-size-l: 1.25rem;
+      --font-size-xl: 1.5rem;
+      --font-size-2xl: 1.75rem;
+      --font-size-3xl: 2rem;
+      --font-size-4xl: 2.5rem;
+      --ir-border: rgba(255, 255, 255, 0.1);
+      --ir-card-bg: rgba(255, 255, 255, 0.05);
+      --border-radius-m: 12px;
+      --green: #4ade80;
+      --red: #ef4444;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background-color: var(--bg-color-1);
+      color: var(--text-color-primary);
+      font-size: var(--font-size-s);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    /* === HEADER === */
+    .site-header {
+      background: linear-gradient(135deg, #333 0%, #2a2a2a 50%, #1a1a1a 100%);
+      border-bottom: 2px solid var(--color-primary);
+      padding: 16px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .site-header__inner {
+      max-width: 1200px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .site-header__logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+    .site-header__logo img {
+      height: 32px;
+    }
+
+    /* === MAIN CONTAINER === */
+    .main-container {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 80px 24px;
+    }
+
+    /* === HERO === */
+    .hero {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+    .hero__badge {
+      display: inline-block;
+      padding: 8px 16px;
+      background: var(--color-primary);
+      color: var(--bg-color-1);
+      border-radius: 20px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      margin-bottom: 24px;
+    }
+    .hero__title {
+      font-size: var(--font-size-3xl);
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+    .hero__title span { color: var(--color-primary); }
+    .hero__subtitle {
+      font-size: var(--font-size-l);
+      color: var(--text-color-secondary);
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    /* === FORM CARD === */
+    .form-card {
+      background: var(--ir-card-bg);
+      border: 1px solid var(--ir-border);
+      border-radius: 16px;
+      padding: 40px;
+    }
+    .form-card__title {
+      font-size: var(--font-size-xl);
+      font-weight: 600;
+      margin-bottom: 24px;
+      text-align: center;
+    }
+    .form-group {
+      margin-bottom: 20px;
+    }
+    .form-group label {
+      display: block;
+      font-size: 0.875rem;
+      color: var(--text-color-secondary);
+      margin-bottom: 8px;
+    }
+    .form-group input {
+      width: 100%;
+      padding: 16px;
+      background: var(--bg-color-2);
+      border: 1px solid var(--ir-border);
+      border-radius: 8px;
+      color: var(--text-color-primary);
+      font-size: var(--font-size-m);
+      transition: border-color 0.2s;
+    }
+    .form-group input:focus {
+      outline: none;
+      border-color: var(--color-primary);
+    }
+    .form-group input::placeholder {
+      color: var(--text-color-tertiary);
+    }
+
+    /* === BUTTON === */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 18px 32px;
+      font-size: var(--font-size-m);
+      font-weight: 600;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.3s ease;
+    }
+    .btn--primary {
+      background: var(--color-primary);
+      color: black;
+    }
+    .btn--primary:hover {
+      background: var(--color-primary-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 40px rgba(255, 214, 10, 0.3);
+    }
+    .btn--primary:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    /* === LOADING STATE === */
+    .loading-state {
+      display: none;
+      text-align: center;
+      padding: 60px 40px;
+    }
+    .loading-state.active {
+      display: block;
+    }
+    .loading-spinner {
+      width: 64px;
+      height: 64px;
+      border: 4px solid var(--ir-border);
+      border-top-color: var(--color-primary);
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+      margin: 0 auto 24px;
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    .loading-state__title {
+      font-size: var(--font-size-xl);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .loading-state__subtitle {
+      color: var(--text-color-secondary);
+    }
+
+    /* === ERROR STATE === */
+    .error-state {
+      display: none;
+      text-align: center;
+      padding: 40px;
+    }
+    .error-state.active {
+      display: block;
+    }
+    .error-state__icon {
+      font-size: 48px;
+      color: var(--red);
+      margin-bottom: 16px;
+    }
+    .error-state__title {
+      font-size: var(--font-size-xl);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .error-state__message {
+      color: var(--text-color-secondary);
+      margin-bottom: 24px;
+    }
+    .error-state__btn {
+      background: transparent;
+      border: 1px solid var(--ir-border);
+      color: var(--text-color-primary);
+    }
+    .error-state__btn:hover {
+      background: var(--ir-card-bg);
+    }
+
+    /* === BENEFITS === */
+    .benefits {
+      margin-top: 48px;
+    }
+    .benefits__title {
+      text-align: center;
+      font-size: var(--font-size-m);
+      color: var(--text-color-tertiary);
+      margin-bottom: 24px;
+    }
+    .benefits__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+    }
+    .benefit {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 16px;
+      background: var(--ir-card-bg);
+      border-radius: 8px;
+    }
+    .benefit__icon {
+      color: var(--color-primary);
+      font-size: 1.25rem;
+    }
+    .benefit__text {
+      font-size: 0.9375rem;
+      color: var(--text-color-secondary);
+    }
+
+    /* === REPORT CONTAINER === */
+    .report-container {
+      display: none;
+    }
+    .report-container.active {
+      display: block;
+    }
+    .report-frame {
+      width: 100%;
+      min-height: 80vh;
+      border: none;
+      border-radius: 12px;
+      background: var(--bg-color-2);
+    }
+    .report-actions {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      margin-top: 24px;
+    }
+    .report-actions .btn {
+      width: auto;
+      padding: 12px 24px;
+    }
+
+    /* === FOOTER === */
+    .site-footer {
+      text-align: center;
+      padding: 48px 24px;
+      color: var(--text-color-tertiary);
+      font-size: 0.875rem;
+    }
+    .site-footer a {
+      color: var(--color-primary);
+      text-decoration: none;
+    }
+
+    /* === RESPONSIVE === */
+    @media (max-width: 768px) {
+      .main-container { padding: 48px 16px; }
+      .form-card { padding: 24px; }
+      .hero__title { font-size: var(--font-size-2xl); }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="/" class="site-header__logo">
+        <img src="logo/logo-good-size.png" alt="Iron Rainbow">
+        <img src="logo/text-horizontal.svg" alt="Iron Rainbow">
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-container">
+
+    <!-- Form State -->
+    <div id="form-state">
+      <div class="hero">
+        <div class="hero__badge">Free Analysis</div>
+        <h1 class="hero__title">Get Your <span>Market Position Report</span></h1>
+        <p class="hero__subtitle">See how your powder coating shop stacks up. Get insights on your digital presence, growth gaps, and revenue potential.</p>
+      </div>
+
+      <div class="form-card">
+        <h2 class="form-card__title">Enter Your Website</h2>
+        <form id="report-form" onsubmit="generateReport(event)">
+          <div class="form-group">
+            <label for="website">Your Website URL</label>
+            <input type="url" id="website" name="website" placeholder="https://yourshop.com" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email (for report delivery)</label>
+            <input type="email" id="email" name="email" placeholder="you@yourshop.com" required>
+          </div>
+          <button type="submit" class="btn btn--primary" id="submit-btn">
+            <i class="fas fa-chart-line"></i>
+            Generate My Free Report
+          </button>
+        </form>
+      </div>
+
+      <div class="benefits">
+        <p class="benefits__title">Your report includes:</p>
+        <div class="benefits__grid">
+          <div class="benefit">
+            <i class="fas fa-globe benefit__icon"></i>
+            <span class="benefit__text">Digital presence score</span>
+          </div>
+          <div class="benefit">
+            <i class="fas fa-search benefit__icon"></i>
+            <span class="benefit__text">Services detected</span>
+          </div>
+          <div class="benefit">
+            <i class="fas fa-star benefit__icon"></i>
+            <span class="benefit__text">Reputation snapshot</span>
+          </div>
+          <div class="benefit">
+            <i class="fas fa-chart-line benefit__icon"></i>
+            <span class="benefit__text">Market opportunity</span>
+          </div>
+          <div class="benefit">
+            <i class="fas fa-exclamation-triangle benefit__icon"></i>
+            <span class="benefit__text">Growth gaps</span>
+          </div>
+          <div class="benefit">
+            <i class="fas fa-dollar-sign benefit__icon"></i>
+            <span class="benefit__text">Revenue potential</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Loading State -->
+    <div id="loading-state" class="loading-state">
+      <div class="loading-spinner"></div>
+      <h2 class="loading-state__title">Analyzing Your Shop...</h2>
+      <p class="loading-state__subtitle">This may take a moment. We're gathering data about your digital presence.</p>
+    </div>
+
+    <!-- Error State -->
+    <div id="error-state" class="error-state">
+      <div class="error-state__icon"><i class="fas fa-exclamation-circle"></i></div>
+      <h2 class="error-state__title">Couldn't Generate Report</h2>
+      <p class="error-state__message" id="error-message">Something went wrong. Please try again.</p>
+      <button class="btn error-state__btn" onclick="resetForm()">
+        <i class="fas fa-redo"></i>
+        Try Again
+      </button>
+    </div>
+
+    <!-- Report Container -->
+    <div id="report-container" class="report-container">
+      <iframe id="report-frame" class="report-frame"></iframe>
+      <div class="report-actions">
+        <a id="download-pdf-btn" class="btn btn--primary" href="#">
+          <i class="fas fa-file-pdf"></i>
+          Download PDF
+        </a>
+        <button class="btn error-state__btn" onclick="resetForm()">
+          <i class="fas fa-redo"></i>
+          Generate Another Report
+        </button>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>Powered by <a href="https://ironrainbow.com">Iron Rainbow</a></p>
+    <p style="margin-top: 8px;">Questions? <a href="mailto:partners@ironrainbow.com">partners@ironrainbow.com</a></p>
+  </footer>
+
+  <script>
+    let currentSlug = null;
+
+    async function generateReport(event) {
+      event.preventDefault();
+
+      const url = document.getElementById('website').value.trim();
+      const email = document.getElementById('email').value.trim();
+
+      if (!url) {
+        alert('Please enter your website URL');
+        return;
+      }
+
+      // Show loading state
+      document.getElementById('form-state').style.display = 'none';
+      document.getElementById('loading-state').classList.add('active');
+      document.getElementById('error-state').classList.remove('active');
+      document.getElementById('report-container').classList.remove('active');
+
+      try {
+        const response = await fetch('/api/report/generate', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ url, email })
+        });
+
+        const data = await response.json();
+
+        if (!data.success) {
+          throw new Error(data.error || 'Failed to generate report');
+        }
+
+        // Show report
+        currentSlug = data.partnerSlug;
+        document.getElementById('report-frame').srcdoc = data.html;
+        document.getElementById('download-pdf-btn').href = `/api/report/${currentSlug}/pdf`;
+        document.getElementById('loading-state').classList.remove('active');
+        document.getElementById('report-container').classList.add('active');
+
+      } catch (err) {
+        console.error('Report error:', err);
+        document.getElementById('loading-state').classList.remove('active');
+        document.getElementById('error-message').textContent = err.message;
+        document.getElementById('error-state').classList.add('active');
+      }
+    }
+
+    function resetForm() {
+      document.getElementById('form-state').style.display = 'block';
+      document.getElementById('loading-state').classList.remove('active');
+      document.getElementById('error-state').classList.remove('active');
+      document.getElementById('report-container').classList.remove('active');
+      document.getElementById('report-form').reset();
+      currentSlug = null;
+    }
+
+    // Handle URL parameters (for pre-filled links)
+    const urlParams = new URLSearchParams(window.location.search);
+    const prefilledUrl = urlParams.get('url');
+    if (prefilledUrl) {
+      document.getElementById('website').value = prefilledUrl;
+    }
+  </script>
+</body>
+</html>

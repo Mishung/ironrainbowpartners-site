@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A&B Sandblasting & Powdercoating - Iron Rainbow Partner</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --yellow: #ffd60a;
+      --yellow-hover: #e6c109;
+      --bg-1: #0d0d0d;
+      --bg-2: #1a1a1a;
+      --bg-3: #2a2a2a;
+      --text-1: #ffffff;
+      --text-2: rgba(255,255,255,0.8);
+      --text-3: rgba(255,255,255,0.5);
+      --green: #22c55e;
+      --radius: 16px;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg-1);
+      color: var(--text-1);
+      min-height: 100vh;
+    }
+
+    /* Header */
+    .header {
+      background: var(--bg-2);
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .header__logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 1.25rem;
+    }
+
+    .header__logo img {
+      height: 32px;
+    }
+
+    .header__nav {
+      display: flex;
+      gap: 24px;
+    }
+
+    .header__nav a {
+      color: var(--text-2);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .header__nav a:hover {
+      color: var(--yellow);
+    }
+
+    /* Hero - Full width with background */
+    .hero {
+      background: linear-gradient(to bottom, var(--bg-2), var(--bg-1));
+      padding: 80px 24px;
+    }
+
+    .hero__container {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .hero__content h1 {
+      font-size: 2.5rem;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .hero__content h1 span {
+      color: var(--yellow);
+    }
+
+    .hero__location {
+      color: var(--text-2);
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+    }
+
+    .hero__location i {
+      color: var(--yellow);
+      margin-right: 8px;
+    }
+
+    .hero__ratings {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .rating-badge {
+      background: var(--bg-3);
+      padding: 10px 16px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .rating-badge__stars {
+      color: var(--yellow);
+      font-size: 0.9rem;
+    }
+
+    .rating-badge__score {
+      font-weight: 600;
+    }
+
+    .rating-badge__source {
+      color: var(--text-3);
+      font-size: 0.85rem;
+    }
+
+    .hero__cta {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--yellow);
+      color: #000;
+      font-weight: 600;
+      font-size: 1.1rem;
+      padding: 16px 32px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .btn-primary:hover {
+      background: var(--yellow-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      color: var(--text-2);
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    .btn-secondary:hover {
+      color: var(--yellow);
+    }
+
+    .hero__image {
+      position: relative;
+    }
+
+    .hero__logo-card {
+      background: white;
+      border-radius: 16px;
+      padding: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    }
+
+    .hero__logo-card img {
+      max-width: 100%;
+      max-height: 150px;
+    }
+
+    .hero__badge {
+      position: absolute;
+      bottom: -16px;
+      right: -16px;
+      background: var(--green);
+      color: white;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 8px 24px rgba(34, 197, 94, 0.3);
+    }
+
+    /* Services */
+    .section {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 60px 24px;
+    }
+
+    .section__header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section__title {
+      font-size: 1.75rem;
+      margin-bottom: 8px;
+    }
+
+    .section__subtitle {
+      color: var(--text-3);
+    }
+
+    .services-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .service-item {
+      background: var(--bg-2);
+      border-radius: 12px;
+      padding: 24px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .service-item__icon {
+      width: 48px;
+      height: 48px;
+      background: rgba(255, 214, 10, 0.1);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--yellow);
+      font-size: 1.25rem;
+    }
+
+    .service-item__name {
+      font-weight: 500;
+      font-size: 1.1rem;
+    }
+
+    .service-item__desc {
+      color: var(--text-3);
+      font-size: 0.9rem;
+      margin-top: 4px;
+    }
+
+    /* Why IR */
+    .why-ir {
+      background: var(--bg-2);
+      border-radius: var(--radius);
+      padding: 48px;
+    }
+
+    .why-ir__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      margin-top: 32px;
+    }
+
+    .why-ir__item {
+      text-align: center;
+    }
+
+    .why-ir__icon {
+      width: 64px;
+      height: 64px;
+      background: rgba(255, 214, 10, 0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+      font-size: 1.5rem;
+      color: var(--yellow);
+    }
+
+    .why-ir__item h3 {
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+    }
+
+    .why-ir__item p {
+      color: var(--text-3);
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    /* Gallery placeholder */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .gallery__item {
+      aspect-ratio: 1;
+      background: var(--bg-3);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-3);
+    }
+
+    /* CTA */
+    .cta-section {
+      background: linear-gradient(135deg, var(--bg-2), var(--bg-3));
+      border-radius: var(--radius);
+      padding: 60px;
+      text-align: center;
+    }
+
+    .cta-section h2 {
+      font-size: 2rem;
+      margin-bottom: 16px;
+    }
+
+    .cta-section p {
+      color: var(--text-2);
+      margin-bottom: 32px;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Footer */
+    .footer {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding: 32px 24px;
+      margin-top: 60px;
+    }
+
+    .footer__container {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer__powered {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-3);
+      font-size: 0.9rem;
+    }
+
+    .footer__powered img {
+      height: 20px;
+    }
+
+    .footer__links {
+      display: flex;
+      gap: 24px;
+    }
+
+    .footer__links a {
+      color: var(--text-3);
+      text-decoration: none;
+      font-size: 0.85rem;
+    }
+
+    .footer__links a:hover {
+      color: var(--yellow);
+    }
+
+    @media (max-width: 768px) {
+      .hero__container {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero__ratings {
+        justify-content: center;
+      }
+
+      .hero__cta {
+        justify-content: center;
+        flex-direction: column;
+      }
+
+      .hero__image {
+        order: -1;
+      }
+
+      .hero__badge {
+        bottom: -12px;
+        right: 50%;
+        transform: translateX(50%);
+      }
+
+      .services-list {
+        grid-template-columns: 1fr;
+      }
+
+      .why-ir__grid {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header__logo">
+      <img src="https://ironrainbowpartners.com/logo/text-horizontal.svg" alt="Iron Rainbow" style="height: 28px;">
+    </div>
+    <nav class="header__nav">
+      <a href="/customize">Customize</a>
+      <a href="/partners">Find a Shop</a>
+      <a href="/colors">Colors</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero__container">
+      <div class="hero__content">
+        <h1>
+          Professional Powder Coating by
+          <span>A&B Sandblasting</span>
+        </h1>
+        <div class="hero__location">
+          <i class="fas fa-map-marker-alt"></i>
+          Hudson, New Hampshire
+        </div>
+
+        <div class="hero__ratings">
+          <div class="rating-badge">
+            <div class="rating-badge__stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <span class="rating-badge__score">4.8</span>
+            <span class="rating-badge__source">Google (19)</span>
+          </div>
+        </div>
+
+        <div class="hero__cta">
+          <a href="/customize?partner=a-b-sandblasting-powdercoating" class="btn-primary">
+            <i class="fas fa-cube"></i>
+            Start Your Project
+          </a>
+          <a href="#services" class="btn-secondary">
+            View Services <i class="fas fa-arrow-down"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__image">
+        <div class="hero__logo-card">
+          <img src="https://abpowder.com/wp-content/uploads/2020/08/AB-SBPC_Logo_Website.png" alt="A&B Sandblasting & Powdercoating">
+        </div>
+        <div class="hero__badge">
+          <i class="fas fa-shield-alt"></i>
+          Verified Partner
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="services">
+    <div class="section__header">
+      <h2 class="section__title">Services Available</h2>
+      <p class="section__subtitle">Professional coating services for any project</p>
+    </div>
+
+    <div class="services-list">
+      <div class="service-item">
+        <div class="service-item__icon"><i class="fas fa-spray-can"></i></div>
+        <div>
+          <div class="service-item__name">Powder Coating</div>
+          <div class="service-item__desc">Durable finish for metal parts</div>
+        </div>
+      </div>
+      <div class="service-item">
+        <div class="service-item__icon"><i class="fas fa-wind"></i></div>
+        <div>
+          <div class="service-item__name">Sandblasting</div>
+          <div class="service-item__desc">Surface prep and rust removal</div>
+        </div>
+      </div>
+      <div class="service-item">
+        <div class="service-item__icon"><i class="fas fa-cogs"></i></div>
+        <div>
+          <div class="service-item__name">Metal Finishing</div>
+          <div class="service-item__desc">Complete metal restoration</div>
+        </div>
+      </div>
+      <div class="service-item">
+        <div class="service-item__icon"><i class="fas fa-fire"></i></div>
+        <div>
+          <div class="service-item__name">Metal Fabrication</div>
+          <div class="service-item__desc">Custom metalwork and welding</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Iron Rainbow -->
+  <section class="section">
+    <div class="why-ir">
+      <div class="section__header">
+        <h2 class="section__title">Why Book Through Iron Rainbow?</h2>
+      </div>
+
+      <div class="why-ir__grid">
+        <div class="why-ir__item">
+          <div class="why-ir__icon"><i class="fas fa-dollar-sign"></i></div>
+          <h3>Instant Pricing</h3>
+          <p>See exactly what you'll pay before you commit. No surprises, no waiting for quotes.</p>
+        </div>
+        <div class="why-ir__item">
+          <div class="why-ir__icon"><i class="fas fa-cube"></i></div>
+          <h3>3D Customizer</h3>
+          <p>Visualize your project in 3D. Pick colors, see how it looks, then order.</p>
+        </div>
+        <div class="why-ir__item">
+          <div class="why-ir__icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>Quality Guaranteed</h3>
+          <p>All work backed by the Iron Rainbow satisfaction guarantee.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery placeholder -->
+  <section class="section">
+    <div class="section__header">
+      <h2 class="section__title">Recent Work</h2>
+      <p class="section__subtitle">Projects completed by A&B Sandblasting</p>
+    </div>
+
+    <div class="gallery">
+      <div class="gallery__item" style="background: linear-gradient(135deg, #2a2a2a, #3a3a3a);"><span style="color: var(--text-3);">Coming Soon</span></div>
+      <div class="gallery__item" style="background: linear-gradient(135deg, #2a2a2a, #3a3a3a);"><span style="color: var(--text-3);">Coming Soon</span></div>
+      <div class="gallery__item" style="background: linear-gradient(135deg, #2a2a2a, #3a3a3a);"><span style="color: var(--text-3);">Coming Soon</span></div>
+      <div class="gallery__item" style="background: linear-gradient(135deg, #2a2a2a, #3a3a3a);"><span style="color: var(--text-3);">Coming Soon</span></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="cta-section">
+      <h2>Ready to start your project?</h2>
+      <p>Design your custom powder coating in our 3D configurator. Get instant pricing and book online.</p>
+      <a href="/customize?partner=a-b-sandblasting-powdercoating" class="btn-primary">
+        <i class="fas fa-cube"></i>
+        Open Customizer
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__powered">
+        <span>Powered by</span>
+        <img src="https://ironrainbowpartners.com/logo/text-horizontal.svg" alt="Iron Rainbow">
+      </div>
+      <div class="footer__links">
+        <a href="/about">About Iron Rainbow</a>
+        <a href="/partners">Become a Partner</a>
+        <a href="/support">Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
